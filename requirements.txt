@@ -1,0 +1,10 @@
+langchain
+langchain_community
+langgraph
+pandas
+numpy 
+scikit-learn
+pydantic
+matplotlib
+seaborn
+ydata-profiling
