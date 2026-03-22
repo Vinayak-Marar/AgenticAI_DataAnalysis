@@ -9,3 +9,4 @@ pydantic
 matplotlib
 seaborn
 ydata-profiling
+flask
